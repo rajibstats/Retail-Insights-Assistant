@@ -1,0 +1,265 @@
+{
+    "Amazon Sale Report.csv": {
+        "columns": [
+            "index",
+            "order_id",
+            "date",
+            "status",
+            "fulfilment",
+            "sales_channel",
+            "ship_service_level",
+            "style",
+            "sku",
+            "category",
+            "size",
+            "asin",
+            "courier_status",
+            "qty",
+            "currency",
+            "amount",
+            "ship_city",
+            "ship_state",
+            "ship_postal_code",
+            "ship_country",
+            "promotion_ids",
+            "b2b",
+            "fulfilled_by",
+            "unnamed:_22"
+        ],
+        "row_count": 200,
+        "numeric_columns": [
+            "index",
+            "qty",
+            "amount",
+            "ship_postal_code",
+            "unnamed:_22"
+        ],
+        "string_columns": [
+            "order_id",
+            "date",
+            "status",
+            "fulfilment",
+            "sales_channel",
+            "ship_service_level",
+            "style",
+            "sku",
+            "category",
+            "size",
+            "asin",
+            "courier_status",
+            "currency",
+            "ship_city",
+            "ship_state",
+            "ship_country",
+            "promotion_ids",
+            "fulfilled_by"
+        ]
+    },
+    "Cloud Warehouse Compersion Chart.csv": {
+        "columns": [
+            "index",
+            "shiprocket",
+            "unnamed:_1",
+            "increff"
+        ],
+        "row_count": 50,
+        "numeric_columns": [
+            "index"
+        ],
+        "string_columns": [
+            "shiprocket",
+            "unnamed:_1",
+            "increff"
+        ]
+    },
+    "Expense IIGF.csv": {
+        "columns": [
+            "index",
+            "recived_amount",
+            "unnamed:_1",
+            "expance",
+            "unnamed:_3"
+        ],
+        "row_count": 17,
+        "numeric_columns": [
+            "index"
+        ],
+        "string_columns": [
+            "recived_amount",
+            "unnamed:_1",
+            "expance",
+            "unnamed:_3"
+        ]
+    },
+    "International sale Report.csv": {
+        "columns": [
+            "index",
+            "date",
+            "months",
+            "customer",
+            "style",
+            "sku",
+            "size",
+            "pcs",
+            "rate",
+            "gross_amt"
+        ],
+        "row_count": 200,
+        "numeric_columns": [
+            "index",
+            "pcs",
+            "rate",
+            "gross_amt"
+        ],
+        "string_columns": [
+            "date",
+            "months",
+            "customer",
+            "style",
+            "sku",
+            "size"
+        ]
+    },
+    "May-2022.csv": {
+        "columns": [
+            "index",
+            "sku",
+            "style_id",
+            "catalog",
+            "category",
+            "weight",
+            "tp",
+            "mrp_old",
+            "final_mrp_old",
+            "ajio_mrp",
+            "amazon_mrp",
+            "amazon_fba_mrp",
+            "flipkart_mrp",
+            "limeroad_mrp",
+            "myntra_mrp",
+            "paytm_mrp",
+            "snapdeal_mrp"
+        ],
+        "row_count": 200,
+        "numeric_columns": [
+            "index",
+            "weight",
+            "tp",
+            "mrp_old",
+            "final_mrp_old",
+            "ajio_mrp",
+            "amazon_mrp",
+            "amazon_fba_mrp",
+            "flipkart_mrp",
+            "limeroad_mrp",
+            "myntra_mrp",
+            "paytm_mrp",
+            "snapdeal_mrp"
+        ],
+        "string_columns": [
+            "sku",
+            "style_id",
+            "catalog",
+            "category"
+        ]
+    },
+    "P  L March 2021.csv": {
+        "columns": [
+            "index",
+            "sku",
+            "style_id",
+            "catalog",
+            "category",
+            "weight",
+            "tp_1",
+            "tp_2",
+            "mrp_old",
+            "final_mrp_old",
+            "ajio_mrp",
+            "amazon_mrp",
+            "amazon_fba_mrp",
+            "flipkart_mrp",
+            "limeroad_mrp",
+            "myntra_mrp",
+            "paytm_mrp",
+            "snapdeal_mrp"
+        ],
+        "row_count": 200,
+        "numeric_columns": [
+            "index",
+            "weight",
+            "tp_1",
+            "tp_2",
+            "mrp_old",
+            "final_mrp_old",
+            "ajio_mrp",
+            "amazon_mrp",
+            "amazon_fba_mrp",
+            "flipkart_mrp",
+            "limeroad_mrp",
+            "myntra_mrp",
+            "paytm_mrp",
+            "snapdeal_mrp"
+        ],
+        "string_columns": [
+            "sku",
+            "style_id",
+            "catalog",
+            "category"
+        ]
+    },
+    "Sale Report.csv": {
+        "columns": [
+            "index",
+            "sku_code",
+            "design_no.",
+            "stock",
+            "category",
+            "size",
+            "color"
+        ],
+        "row_count": 200,
+        "numeric_columns": [
+            "index",
+            "stock"
+        ],
+        "string_columns": [
+            "sku_code",
+            "design_no.",
+            "category",
+            "size",
+            "color"
+        ]
+    },
+    "sample_sales.csv": {
+        "columns": [
+            "date",
+            "region",
+            "store_id",
+            "product_category",
+            "product_name",
+            "units_sold",
+            "unit_price",
+            "sales",
+            "cost",
+            "profit",
+            "customer_type"
+        ],
+        "row_count": 200,
+        "numeric_columns": [
+            "units_sold",
+            "unit_price",
+            "sales",
+            "cost",
+            "profit"
+        ],
+        "string_columns": [
+            "date",
+            "region",
+            "store_id",
+            "product_category",
+            "product_name",
+            "customer_type"
+        ]
+    }
+}

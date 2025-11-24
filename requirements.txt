@@ -1,0 +1,9 @@
+langgraph
+langchain-google-genai
+duckdb
+pandas
+python-dotenv
+langchain 
+seaborn 
+matplotlib
+streamlit
